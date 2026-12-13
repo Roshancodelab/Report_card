@@ -29,10 +29,8 @@ How It Works
 4. The program calculates total marks and percentage.
 5. A formatted report card is displayed.
 
-Project Status
-
-Beginner Python Project – Version 1.0
-
 Author
-
 Roshan Kumar Pandit
+
+Project Status
+Completed – Version 1.0
