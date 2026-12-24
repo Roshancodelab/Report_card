@@ -36,11 +36,16 @@ Technologies Used
 Project Structure
 
 Report_card/
+│
 ├── V1.0/
 │   └── Report_card_1.0.py
+│
 ├── V2.0/
 │   └── Report_card_2.0.py
-└── README.md
+│
+├── README.md
+│
+└── reportcard.ipynb
 
 Learning Objective
 
