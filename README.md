@@ -1,36 +1,51 @@
 Student Report Card Management System
 
-About the Project
+A Python-based project developed in two versions, demonstrating my progress in programming and problem-solving.
 
-This is a beginner-level Python project that manages student records and generates formatted report cards.
+Versions
 
-Features
+V1.0 – Student Report Card
 
-- Store multiple student records.
-- Save student ID and name.
-- Store subject-wise marks.
-- Calculate total marks.
-- Calculate percentage.
-- Display formatted report cards.
+- Basic student record management.
+- Subject-wise marks.
+- Total marks and percentage calculation.
+- Formatted report card output.
+
+V2.0 – Student Management System
+
+- Add student records.
+- View student records.
+- Search student records.
+- Update student information.
+- Delete student records.
+- Calculate results and grades.
+- Input validation.
+- JSON-based data persistence.
+- Student ranking based on percentage.
 
 Technologies Used
 
 - Python
-- Jupyter Notebook
-- Dictionaries
-- Loops
-- Conditional-free calculations
+- Dictionaries and Lists
+- Functions
+- File Handling
+- JSON
+- Exception Handling
+- Sorting and Lambda
 
-How It Works
+Project Structure
 
-1. Enter the number of students.
-2. Enter each student's ID and name.
-3. Enter the number of subjects and their marks.
-4. The program calculates total marks and percentage.
-5. A formatted report card is displayed.
+Report_card/
+├── V1.0/
+│   └── Report_card_1.0.py
+├── V2.0/
+│   └── Report_card_2.0.py
+└── README.md
+
+Learning Objective
+
+This project helped me practise Python fundamentals and develop a more structured, menu-driven application.
 
 Author
-Roshan Kumar Pandit
 
-Project Status
-Completed – Version 1.0
+Roshan Pandit
