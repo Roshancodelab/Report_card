@@ -33,19 +33,17 @@ Technologies Used
 - Exception Handling
 - Sorting and Lambda
 
-Project Structure
+ Project Structure
 
+```text
 Report_card/
-│
 ├── V1.0/
 │   └── Report_card_1.0.py
-│
 ├── V2.0/
 │   └── Report_card_2.0.py
-│
 ├── README.md
-│
 └── reportcard.ipynb
+```
 
 Learning Objective
 
